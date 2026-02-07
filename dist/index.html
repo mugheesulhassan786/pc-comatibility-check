@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Compatibility Checker</title>
+  <script type="module" crossorigin src="/assets/main-BtyoYKCd.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/main-4nH2fynG.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>PC Compatibility Checker</h1>
+            <p>Select components to check compatibility</p>
+        </header>
+        
+        <main>
+            <div class="components-grid">
+                <div class="component-group">
+                    <label for="cpu">CPU:</label>
+                    <select id="cpu">
+                        <option value="">Select a CPU</option>
+                    </select>
+                    <div id="cpu-loading" class="loading-indicator">Loading CPUs...</div>
+                </div>
+                
+                <div class="component-group">
+                    <label for="motherboard">Motherboard:</label>
+                    <select id="motherboard">
+                        <option value="">Select a Motherboard</option>
+                    </select>
+                    <div id="motherboard-loading" class="loading-indicator">Loading Motherboards...</div>
+                </div>
+                
+                <div class="component-group">
+                    <label for="gpu">GPU:</label>
+                    <select id="gpu">
+                        <option value="">Select a GPU</option>
+                    </select>
+                    <div id="gpu-loading" class="loading-indicator">Loading GPUs...</div>
+                </div>
+                
+                <div class="component-group">
+                    <label for="ram">RAM:</label>
+                    <select id="ram">
+                        <option value="">Select RAM</option>
+                    </select>
+                    <div id="ram-loading" class="loading-indicator">Loading RAM...</div>
+                </div>
+                
+                <div class="component-group">
+                    <label for="case">Case:</label>
+                    <select id="case">
+                        <option value="">Select a Case</option>
+                    </select>
+                    <div id="case-loading" class="loading-indicator">Loading Cases...</div>
+                </div>
+                
+                <div class="component-group">
+                    <label for="psu">PSU:</label>
+                    <select id="psu">
+                        <option value="">Select a PSU</option>
+                    </select>
+                    <div id="psu-loading" class="loading-indicator">Loading PSUs...</div>
+                </div>
+            </div>
+            
+            <div class="actions">
+                <button id="checkCompatibility">Check Compatibility</button>
+                <div id="compatibility-loading" class="loading-indicator">Checking compatibility...</div>
+            </div>
+            
+            <div id="results">
+                <h2>Compatibility Results</h2>
+                <div id="results-content">
+                    <p>Select components and click "Check Compatibility"</p>
+                </div>
+            </div>
+            
+            <div id="compatibleComponents">
+                <h2>Compatible Components</h2>
+                <p>Compatible components will appear here as you make selections</p>
+            </div>
+        </main>
+    </div>
+    
+</body>
+</html>
